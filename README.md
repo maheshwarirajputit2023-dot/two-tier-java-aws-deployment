@@ -1,3 +1,4 @@
+
 # Two-Tier Java Web Application with AWS Deployment
 
 [![Java](https://img.shields.io/badge/Java-17-orange.svg)](https://www.oracle.com/java/)
@@ -158,3 +159,6 @@ two-tier-java-aws-deployment/
 - **Maheshwari Rajput**
 - **GitHub**: [@maheshwarirajputit2023-dot](https://github.com/maheshwarirajputit2023-dot)
 - **LinkedIn**: [Maheshwari Rajput](https://www.linkedin.com/in/maheshwari-rajput-500446378)
+=======
+# two-tier-java-aws-deployment
+Two-Tier Java Web Application with Spring Boot, MySQL, and AWS EC2 Deployment
