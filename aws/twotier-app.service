@@ -1,0 +1,20 @@
+[Unit]
+Description=Two-Tier Java Spring Boot Web Application
+After=syslog.target network.target mysql.service
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/two-tier-java-aws-deployment
+ExecStart=/usr/bin/java -jar /home/ubuntu/two-tier-java-aws-deployment/target/two-tier-java-aws-deployment-1.0.0.jar
+SuccessExitStatus=143
+Restart=always
+RestartSec=10
+Environment="DB_HOST=localhost"
+Environment="DB_PORT=3306"
+Environment="DB_NAME=twotierdb"
+Environment="DB_USER=springuser"
+Environment="DB_PASSWORD=springpassword"
+
+[Install]
+WantedBy=multi-user.target
